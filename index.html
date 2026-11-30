@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tasikmalaya — Budaya & Wisata</title>
+  <meta name="description" content="Jelajahi keberagaman budaya dan objek wisata Tasikmalaya: kerajinan, tradisi Sunda, dan keindahan alam Priangan Timur." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Sora:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header" id="header">
+    <a class="logo" href="#beranda">Tasikmalaya</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="nav" id="nav" aria-label="Navigasi utama">
+      <a href="#beranda">Beranda</a>
+      <a href="#budaya">Budaya</a>
+      <a href="#wisata">Wisata</a>
+      <a href="#media">Media</a>
+      <a href="#berita">Berita</a>
+      <a href="#jelajah">Jelajah</a>
+      <a href="#saran">Saran</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-backdrop" data-image-slot="hero" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="hero-brand">Tasikmalaya</p>
+        <h1>Warisan budaya &amp; alam Priangan Timur</h1>
+        <p class="hero-lead">
+          Dari kerajinan tangan yang hidup hingga lereng Gunung Galunggung —
+          mengenal wajah Tasikmalaya yang beragam dan hangat.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#budaya">Jelajahi budaya</a>
+          <a class="btn btn-ghost" href="#wisata">Lihat wisata</a>
+        </div>
+      </div>
+      <div class="hero-scroll" aria-hidden="true">
+        <span>Gulir</span>
+      </div>
+    </section>
+
+    <section class="section budaya" id="budaya">
+      <div class="section-intro reveal">
+        <h2>Keberagaman budaya</h2>
+        <p>
+          Tasikmalaya dikenal sebagai kota kerajinan. Tradisi Sunda, keterampilan tangan,
+          dan nilai gotong royong tetap diwariskan dari generasi ke generasi.
+        </p>
+      </div>
+
+      <div class="budaya-grid">
+        <article class="budaya-feature reveal" data-culture="kerajinan">
+          <figure class="budaya-visual visual-payung" data-image-slot="budaya-payung"></figure>
+          <div class="budaya-copy">
+            <h3>Payung Geulis</h3>
+            <p>
+              Payung hias khas Tasikmalaya dengan lukisan motif flora dan geometri.
+              Dibuat secara manual dan menjadi ikon kerajinan yang sering dipamerkan di festival budaya.
+            </p>
+          </div>
+        </article>
+
+        <article class="budaya-feature reverse reveal" data-culture="kerajinan">
+          <figure class="budaya-visual visual-kelom" data-image-slot="budaya-kelom"></figure>
+          <div class="budaya-copy">
+            <h3>Kelom Geulis</h3>
+            <p>
+              Sandal kayu berukir yang elegan. Proses pembuatannya memadukan ketelitian
+              pengrajin kayu dengan estetika Sunda yang lembut dan fungsional.
+            </p>
+          </div>
+        </article>
+
+        <article class="budaya-feature reveal" data-culture="tekstil">
+          <figure class="budaya-visual visual-bordir" data-image-slot="budaya-bordir"></figure>
+          <div class="budaya-copy">
+            <h3>Bordir &amp; Batik</h3>
+            <p>
+              Sentra bordir dan batik di Tasikmalaya menghasilkan kain berkualitas
+              untuk busana formal maupun sehari-hari, dengan motif yang terus berkembang.
+            </p>
+          </div>
+        </article>
+
+        <article class="budaya-feature reverse reveal" data-culture="tradisi">
+          <figure class="budaya-visual visual-naga" data-image-slot="budaya-naga"></figure>
+          <div class="budaya-copy">
+            <h3>Tradisi Kampung Naga</h3>
+            <p>
+              Masyarakat adat Kampung Naga menjaga tata ruang, arsitektur, dan ritual
+              yang selaras dengan alam — potret hidup keberagaman budaya Sunda yang otentik.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section wisata" id="wisata">
+      <div class="section-intro reveal">
+        <h2>Objek wisata</h2>
+        <p>
+          Alam vulkanik, danau tenang, dan kampung adat menunggu untuk dijelajahi.
+          Pilih kategori untuk menemukan destinasi favoritmu.
+        </p>
+      </div>
+
+      <div class="filter-bar reveal" role="tablist" aria-label="Filter destinasi">
+        <button class="filter-btn is-active" role="tab" aria-selected="true" data-filter="semua">Semua</button>
+        <button class="filter-btn" role="tab" aria-selected="false" data-filter="alam">Alam</button>
+        <button class="filter-btn" role="tab" aria-selected="false" data-filter="budaya">Budaya</button>
+        <button class="filter-btn" role="tab" aria-selected="false" data-filter="religi">Religi</button>
+      </div>
+
+      <div class="wisata-list" id="wisataList">
+        <article
+          class="wisata-item reveal"
+          data-category="alam"
+          data-name="Gunung Galunggung"
+          data-lat="-7.2500"
+          data-lng="108.0580"
+          data-address="Gunung Galunggung, Tasikmalaya, Jawa Barat"
+        >
+          <div class="wisata-media visual-galunggung" data-image-slot="wisata-galunggung"></div>
+          <div class="wisata-body">
+            <span class="tag">Alam</span>
+            <h3>Gunung Galunggung</h3>
+            <p>
+              Gunung berapi aktif dengan kawah, pemandian air panas, dan jalur pendakian.
+              Cocok untuk pecinta alam dan pemandangan matahari terbit.
+            </p>
+            <button type="button" class="map-btn" data-map-trigger aria-label="Lihat lokasi Gunung Galunggung di peta">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/>
+              </svg>
+              <span>Lihat lokasi</span>
+            </button>
+          </div>
+        </article>
+
+        <article
+          class="wisata-item reveal"
+          data-category="budaya"
+          data-name="Kampung Naga"
+          data-lat="-7.3594"
+          data-lng="108.0661"
+          data-address="Kampung Naga, Neglasari, Salawu, Tasikmalaya"
+        >
+          <div class="wisata-media visual-kampung-naga" data-image-slot="wisata-kampung-naga"></div>
+          <div class="wisata-body">
+            <span class="tag">Budaya</span>
+            <h3>Kampung Naga</h3>
+            <p>
+              Desa adat di kaki gunung yang mempertahankan rumah panggung, adat istiadat,
+              dan larangan modern tertentu demi menjaga warisan leluhur.
+            </p>
+            <button type="button" class="map-btn" data-map-trigger aria-label="Lihat lokasi Kampung Naga di peta">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/>
+              </svg>
+              <span>Lihat lokasi</span>
+            </button>
+          </div>
+        </article>
+
+        <article
+          class="wisata-item reveal"
+          data-category="alam"
+          data-name="Situ Gede"
+          data-lat="-7.3506"
+          data-lng="108.2140"
+          data-address="Situ Gede, Kota Tasikmalaya, Jawa Barat"
+        >
+          <div class="wisata-media visual-situ" data-image-slot="wisata-situ"></div>
+          <div class="wisata-body">
+            <span class="tag">Alam</span>
+            <h3>Situ Gede</h3>
+            <p>
+              Danau tenang di tengah kota yang ideal untuk bersantai, memancing,
+              dan menikmati suasana sore bersama keluarga.
+            </p>
+            <button type="button" class="map-btn" data-map-trigger aria-label="Lihat lokasi Situ Gede di peta">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/>
+              </svg>
+              <span>Lihat lokasi</span>
+            </button>
+          </div>
+        </article>
+
+        <article
+          class="wisata-item reveal"
+          data-category="alam"
+          data-name="Cipanas Galunggung"
+          data-lat="-7.2680"
+          data-lng="108.0750"
+          data-address="Cipanas Galunggung, Tasikmalaya, Jawa Barat"
+        >
+          <div class="wisata-media visual-cipanas" data-image-slot="wisata-cipanas"></div>
+          <div class="wisata-body">
+            <span class="tag">Alam</span>
+            <h3>Cipanas Galunggung</h3>
+            <p>
+              Area pemandian air panas alami di lereng Galunggung.
+              Uap hangat dan panorama pegunungan menjadi daya tarik utama.
+            </p>
+            <button type="button" class="map-btn" data-map-trigger aria-label="Lihat lokasi Cipanas Galunggung di peta">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/>
+              </svg>
+              <span>Lihat lokasi</span>
+            </button>
+          </div>
+        </article>
+
+        <article
+          class="wisata-item reveal"
+          data-category="religi"
+          data-name="Masjid Agung Tasikmalaya"
+          data-lat="-7.3274"
+          data-lng="108.2205"
+          data-address="Masjid Agung Kota Tasikmalaya, Jawa Barat"
+        >
+          <div class="wisata-media visual-masjid" data-image-slot="wisata-masjid"></div>
+          <div class="wisata-body">
+            <span class="tag">Religi</span>
+            <h3>Masjid Agung Tasikmalaya</h3>
+            <p>
+              Landmark keagamaan dan sosial masyarakat setempat.
+              Arsitekturnya mencerminkan identitas kota yang religius dan terbuka.
+            </p>
+            <button type="button" class="map-btn" data-map-trigger aria-label="Lihat lokasi Masjid Agung di peta">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/>
+              </svg>
+              <span>Lihat lokasi</span>
+            </button>
+          </div>
+        </article>
+
+        <article
+          class="wisata-item reveal"
+          data-category="budaya"
+          data-name="Sentra Kerajinan Tasikmalaya"
+          data-lat="-7.3270"
+          data-lng="108.2200"
+          data-address="Sentra Kerajinan, Kota Tasikmalaya, Jawa Barat"
+        >
+          <div class="wisata-media visual-kerajinan" data-image-slot="wisata-kerajinan"></div>
+          <div class="wisata-body">
+            <span class="tag">Budaya</span>
+            <h3>Sentra Kerajinan</h3>
+            <p>
+              Kunjungi bengkel payung geulis, kelom, dan bordir untuk melihat proses pembuatan
+              serta membawa pulang oleh-oleh khas Tasikmalaya.
+            </p>
+            <button type="button" class="map-btn" data-map-trigger aria-label="Lihat lokasi Sentra Kerajinan di peta">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/>
+              </svg>
+              <span>Lihat lokasi</span>
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="map-modal" id="mapModal" hidden>
+      <div class="map-modal-backdrop" data-map-close></div>
+      <div class="map-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="mapModalTitle">
+        <header class="map-modal-header">
+          <div>
+            <h3 id="mapModalTitle">Lokasi</h3>
+            <p class="map-modal-address" id="mapModalAddress"></p>
+          </div>
+          <button type="button" class="map-modal-close" data-map-close aria-label="Tutup peta">&times;</button>
+        </header>
+        <div class="map-modal-frame">
+          <iframe id="mapFrame" title="Peta lokasi wisata" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <footer class="map-modal-footer">
+          <a class="btn btn-primary" id="mapOpenExternal" href="#" target="_blank" rel="noopener noreferrer">
+            Buka di Google Maps
+          </a>
+        </footer>
+      </div>
+    </div>
+
+    <section class="section media" id="media">
+      <div class="section-intro reveal">
+        <h2>Video &amp; lagu</h2>
+        <p>
+          Saksikan video dan dengarkan lagu yang diunggah dari dashboard admin.
+          File disimpan di browser perangkatmu.
+        </p>
+      </div>
+
+      <div class="media-blocks reveal">
+        <div class="media-block">
+          <h3 class="media-block-title">Video</h3>
+          <div class="media-panel is-active" id="publicVideos"></div>
+        </div>
+        <div class="media-block">
+          <h3 class="media-block-title">Lagu</h3>
+          <div class="media-panel is-active" id="publicSongs"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section berita" id="berita">
+      <div class="berita-panel reveal">
+        <div class="berita-copy">
+          <h2>Berita Tasikmalaya</h2>
+          <p>
+            Ikuti kabar dan peristiwa terbaru seputar Tasikmalaya dari Radar Tasik.
+            Klik tombol di bawah untuk membuka portal beritanya.
+          </p>
+          <a
+            class="btn btn-primary"
+            href="https://radartasik.id/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Buka Radar Tasik
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section jelajah" id="jelajah">
+      <div class="jelajah-panel reveal" data-image-slot="jelajah">
+        <h2>Siap menjelajah Tasikmalaya?</h2>
+        <p>
+          Hormati adat setempat, dukung pengrajin lokal, dan jaga kebersihan alam.
+          Setiap kunjungan adalah bagian dari merawat keberagaman budaya.
+        </p>
+        <form class="tip-form" id="tipForm">
+          <label for="minat">Minat perjalananmu</label>
+          <div class="tip-row">
+            <select id="minat" name="minat" required>
+              <option value="">Pilih minat…</option>
+              <option value="alam">Wisata alam</option>
+              <option value="budaya">Budaya &amp; adat</option>
+              <option value="kerajinan">Kerajinan tangan</option>
+              <option value="kuliner">Kuliner lokal</option>
+            </select>
+            <button type="submit" class="btn btn-primary">Dapatkan saran</button>
+          </div>
+          <p class="tip-result" id="tipResult" hidden></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section saran" id="saran">
+      <div class="section-intro reveal">
+        <h2>Saran &amp; kritik</h2>
+        <p>
+          Bantu kami memperbaiki website ini. Tulis saran, kritik, atau masukan seputar
+          konten budaya dan wisata Tasikmalaya.
+        </p>
+      </div>
+
+      <form class="saran-form reveal" id="saranForm">
+        <div class="saran-grid">
+          <div class="saran-field">
+            <label for="saranNama">Nama</label>
+            <input type="text" id="saranNama" name="nama" required placeholder="Nama kamu" maxlength="60" />
+          </div>
+          <div class="saran-field">
+            <label for="saranJenis">Jenis</label>
+            <select id="saranJenis" name="jenis" required>
+              <option value="saran">Saran</option>
+              <option value="kritik">Kritik</option>
+              <option value="masukan">Masukan umum</option>
+            </select>
+          </div>
+        </div>
+        <div class="saran-field">
+          <label for="saranPesan">Pesan</label>
+          <textarea id="saranPesan" name="pesan" rows="5" required placeholder="Tulis saran atau kritikmu di sini…" maxlength="800"></textarea>
+        </div>
+        <div class="saran-actions">
+          <button type="submit" class="btn btn-primary">Kirim</button>
+          <p class="saran-status" id="saranStatus" hidden></p>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <strong>Tasikmalaya</strong>
+      <span>Budaya · Wisata · Kerajinan</span>
+    </div>
+    <div class="footer-meta">
+      <p>&copy; <span id="year"></span> Website pengenalan budaya &amp; wisata Tasikmalaya.</p>
+      <a class="footer-admin" href="admin.html">Dashboard Admin</a>
+    </div>
+  </footer>
+
+  <div class="music-player" id="musicPlayer" hidden>
+    <audio id="bgMusic" loop preload="auto"></audio>
+    <button type="button" class="music-toggle" id="musicToggle" aria-label="Putar atau jeda musik">
+      <span class="music-icon" id="musicIcon">♪</span>
+      <span class="music-label" id="musicLabel">Memutar lagu…</span>
+    </button>
+  </div>
+
+  <script src="media-store.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

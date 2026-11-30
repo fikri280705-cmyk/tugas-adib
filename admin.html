@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard — Tasikmalaya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Sora:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body class="admin-body">
+  <div class="admin-login" id="loginView">
+    <form class="login-card" id="loginForm">
+      <p class="login-brand">Tasikmalaya</p>
+      <h1>Dashboard Admin</h1>
+      <p class="login-hint">Masuk untuk menambah video &amp; lagu budaya.</p>
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" placeholder="Masukkan password" required autocomplete="current-password" />
+      <p class="login-error" id="loginError" hidden>Password salah. Coba lagi.</p>
+      <button type="submit" class="btn btn-primary">Masuk</button>
+      <p class="login-note">Password demo: <code>admin123</code></p>
+      <a class="login-back" href="index.html">← Kembali ke website</a>
+    </form>
+  </div>
+
+  <div class="admin-app" id="dashboardView" hidden>
+    <aside class="admin-sidebar">
+      <div class="admin-brand">
+        <strong>Tasikmalaya</strong>
+        <span>Admin Panel</span>
+      </div>
+      <nav class="admin-nav">
+        <button type="button" class="admin-nav-btn is-active" data-panel="overview">Ringkasan</button>
+        <button type="button" class="admin-nav-btn" data-panel="videos">Video</button>
+        <button type="button" class="admin-nav-btn" data-panel="songs">Lagu</button>
+        <button type="button" class="admin-nav-btn" data-panel="images">Gambar</button>
+        <button type="button" class="admin-nav-btn" data-panel="feedback">Saran &amp; Kritik</button>
+      </nav>
+      <div class="admin-sidebar-foot">
+        <a href="index.html">Lihat website</a>
+        <button type="button" class="btn-text" id="logoutBtn">Keluar</button>
+      </div>
+    </aside>
+
+    <main class="admin-main">
+      <header class="admin-top">
+        <div>
+          <h1 id="panelTitle">Ringkasan</h1>
+          <p id="panelSubtitle">Kelola konten media website</p>
+        </div>
+      </header>
+
+      <section class="admin-panel is-active" id="panel-overview" data-panel-view="overview">
+        <div class="stat-grid">
+          <article class="stat-card">
+            <span>Total Video</span>
+            <strong id="statVideos">0</strong>
+          </article>
+          <article class="stat-card">
+            <span>Total Lagu</span>
+            <strong id="statSongs">0</strong>
+          </article>
+          <article class="stat-card">
+            <span>Total Media</span>
+            <strong id="statTotal">0</strong>
+          </article>
+          <article class="stat-card">
+            <span>Saran &amp; Kritik</span>
+            <strong id="statFeedback">0</strong>
+          </article>
+        </div>
+        <div class="overview-actions">
+          <button type="button" class="btn btn-primary" data-goto="videos">+ Tambah Video</button>
+          <button type="button" class="btn btn-outline" data-goto="songs">+ Tambah Lagu</button>
+          <button type="button" class="btn btn-outline" data-goto="images">Ubah Gambar</button>
+          <button type="button" class="btn btn-outline" data-goto="feedback">Lihat Masukan</button>
+        </div>
+
+        <div class="admin-list-wrap feedback-preview-wrap">
+          <div class="feedback-preview-head">
+            <h2>Masukan terbaru</h2>
+            <button type="button" class="btn-text-dark" id="refreshFeedbackBtn">Muat ulang</button>
+          </div>
+          <div id="feedbackPreview"></div>
+        </div>
+      </section>
+
+      <section class="admin-panel" id="panel-videos" data-panel-view="videos" hidden>
+        <div class="admin-grid">
+          <form class="admin-form" id="videoForm">
+            <h2>Tambah Video</h2>
+            <label for="videoTitle">Judul</label>
+            <input type="text" id="videoTitle" required placeholder="Contoh: Profil Wisata Galunggung" />
+
+            <label for="videoFile">File video</label>
+            <input type="file" id="videoFile" accept="video/*" required />
+            <p class="field-hint">Format: MP4 / WebM / MOV · maks 80 MB</p>
+
+            <label for="videoDesc">Deskripsi (opsional)</label>
+            <textarea id="videoDesc" rows="3" placeholder="Ringkas isi video…"></textarea>
+
+            <button type="submit" class="btn btn-primary">Simpan Video</button>
+            <p class="form-msg" id="videoMsg" hidden></p>
+          </form>
+
+          <div class="admin-list-wrap">
+            <h2>Daftar Video</h2>
+            <div class="admin-list" id="videoList"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="admin-panel" id="panel-songs" data-panel-view="songs" hidden>
+        <div class="admin-grid">
+          <form class="admin-form" id="songForm">
+            <h2>Tambah Lagu</h2>
+            <label for="songTitle">Judul lagu</label>
+            <input type="text" id="songTitle" required placeholder="Contoh: Bubuy Bulan" />
+
+            <label for="songArtist">Penyanyi / asal</label>
+            <input type="text" id="songArtist" placeholder="Contoh: Lagu Daerah Sunda" />
+
+            <label for="songFile">File audio</label>
+            <input type="file" id="songFile" accept="audio/*" required />
+            <p class="field-hint">Format: MP3 / WAV / OGG · maks 25 MB</p>
+
+            <button type="submit" class="btn btn-primary">Simpan Lagu</button>
+            <p class="form-msg" id="songMsg" hidden></p>
+          </form>
+
+          <div class="admin-list-wrap">
+            <h2>Daftar Lagu</h2>
+            <div class="admin-list" id="songList"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="admin-panel" id="panel-images" data-panel-view="images" hidden>
+        <div class="admin-list-wrap images-wrap">
+          <div class="feedback-preview-head">
+            <h2>Kelola gambar website</h2>
+            <button type="button" class="btn-text-dark" id="reloadImagesBtn">Muat ulang</button>
+          </div>
+          <p class="field-hint">Unggah JPG/PNG/WebP (maks 8 MB) untuk mengganti gambar di beranda, budaya, dan wisata.</p>
+          <div class="image-slots" id="imageSlots"></div>
+        </div>
+      </section>
+
+      <section class="admin-panel" id="panel-feedback" data-panel-view="feedback" hidden>
+        <div class="admin-list-wrap feedback-wrap">
+          <div class="feedback-preview-head">
+            <h2>Masukan pengunjung</h2>
+            <button type="button" class="btn-text-dark" data-goto="feedback" id="reloadFeedbackPanel">Muat ulang</button>
+          </div>
+          <p class="field-hint">Data dari form Saran &amp; Kritik di beranda (pakai URL localhost yang sama).</p>
+          <div class="admin-list" id="feedbackList"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="media-store.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
